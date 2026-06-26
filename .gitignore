@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Cloud / editor / OS junk
+*.cloud
+.cloud/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__MACOSX/
